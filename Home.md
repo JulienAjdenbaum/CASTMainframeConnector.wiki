@@ -1,12 +1,13 @@
 # Mainframe Connector, v0.7
 
-## What is new in this kit? 
-
 ## What this extension contains?
-
+- java:
+    Creates dependencies to Mainframe in Cobol requests using com.ibm.cics.Program as well as create unknown queue objects when JEE is calling some TDQ. # 
+- .Net:
+    Creates dependencies to Database when using Sql queries.
 
 ## In what situation should you install this extension?
-This Kit represent an intermediate stage of CAST methodology or technology, not yet in the product, not yet in the official documentation, not yet in the common practices. I do recommend to use systematically to operate CAST technology at best and serve our customers. This Kit has by definition a limited life-time: content of this Kit is supposed to move in standard product, in standard documentation, or in standard practices.
+This extensions should be used on .Net applications using Linq and in Java applications using com.ibm.cics in order to create the necessary links and objects.  
 
 ## Function Point, Quality and Sizing support
 
