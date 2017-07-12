@@ -1,13 +1,14 @@
-# Mainframe Connector, v0.7
+# Mainframe Connector, v0.8.1
 
 ## What this extension contains?
 - java:
-    Creates dependencies to Mainframe in Cobol requests using com.ibm.cics.Program as well as create unknown queue objects when JEE is calling some TDQ. # 
+    Creates dependencies to Mainframe Cobol requests using com.ibm.cics.Program, com.ibm.cics.TDQ
+    Create unknown queue objects when JEE is calling the Queue and the named Queue has not been analyzed yet.
 - .Net:
-    Creates dependencies to Database when using Sql queries.
+    Creates dependencies to Database as well as type of queries (CRUD) when using Sql queries. This is when the embedded SQL is using Linq.
 
 ## In what situation should you install this extension?
-This extensions should be used on .Net applications using Linq and in Java applications using com.ibm.cics in order to create the necessary links and objects.  
+This extensions should be used on .Net applications using Linq and in Java applications using com.ibm.cics.* in order to create the necessary links and objects.  
 
 ## Function Point, Quality and Sizing support
 
